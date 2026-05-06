@@ -1,0 +1,11 @@
+# Alles ignorieren
+/*
+
+# Nur diese Dinge tracken
+!lib/
+!test/
+!pubspec.yaml
+!pubspec.lock
+!analysis_options.yaml
+!.gitignore
+!README.md
