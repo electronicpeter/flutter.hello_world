@@ -6,6 +6,8 @@
   flutter create --project-name hallo_app .
   flutter pub get
 
+  flutter build apk --release
+
 ## Mit Handy verbinden
   Handy -> Einstellungen -> Entwickleroptionen -> Debug und Debug WLAN
   Debug WLAN -> mit Code verbinden
